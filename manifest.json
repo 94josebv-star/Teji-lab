@@ -1,0 +1,39 @@
+{
+  "tejilab": {
+    "versionName": "0.1.3",
+    "versionCode": 4,
+    "apk": "apk/teji-lab-v0.1.3.apk.b64",
+    "sha256": "bbccfb2e7b9c63477ffca445f93c68df423328cb1d05d69912dc693787e36d3b",
+    "size": 1235869
+  },
+  "apps": {
+    "es.elteji.tejidraw": {
+      "versionName": "1.4.2",
+      "versionCode": 25,
+      "apk": "apk/teji-draw-v1.4.2.apk.b64",
+      "sha256": "9be38310ecd25e6ff2592657212800106ceb10666222d4d9704822a81c8f687c",
+      "size": 256365
+    },
+    "es.elteji.tejifonts": {
+      "versionName": "0.7.2",
+      "versionCode": 11,
+      "apk": "apk/teji-fonts-v0.7.2.apk.b64",
+      "sha256": "7f96652dc409690903769e6c6470600e5d10776ae266b00be895c70b7f480e6c",
+      "size": 145773
+    },
+    "es.elteji.tejiedit": {
+      "versionName": "0.3.1",
+      "versionCode": 8,
+      "apk": "apk/teji-edit-v0.3.1.apk.b64",
+      "sha256": "2bb11757d65d3b3a37c907cd78d6001edfd2355334b96dee61f926a884d22989",
+      "size": 261266
+    },
+    "es.elteji.tejivideo": {
+      "versionName": "0.5.1",
+      "versionCode": 17,
+      "apk": "apk/teji-video-v0.5.1.apk.b64",
+      "sha256": "0ef86f32b2235544e5ef0df5c1f55eda6658048898994f5f5427daddeb5ad579",
+      "size": 415924
+    }
+  }
+}
