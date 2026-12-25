@@ -15,10 +15,10 @@
       "size": 256365
     },
     "es.elteji.tejifonts": {
-      "versionName": "0.7.2",
-      "versionCode": 11,
-      "apk": "apk/teji-fonts-v0.7.2.apk.b64",
-      "sha256": "7f96652dc409690903769e6c6470600e5d10776ae266b00be895c70b7f480e6c",
+      "versionName": "0.7.3",
+      "versionCode": 12,
+      "apk": "apk/teji-fonts-v0.7.3.apk.b64",
+      "sha256": "33b5a016ff03b2ddd1443991be78e2515c0c9572de8a60c62f36d6e6bbd34426",
       "size": 145773
     },
     "es.elteji.tejiedit": {
