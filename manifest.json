@@ -1,10 +1,10 @@
 {
   "tejilab": {
-    "versionName": "0.1.3",
-    "versionCode": 4,
-    "apk": "apk/teji-lab-v0.1.3.apk.b64",
-    "sha256": "bbccfb2e7b9c63477ffca445f93c68df423328cb1d05d69912dc693787e36d3b",
-    "size": 1235869
+    "versionName": "0.1.4",
+    "versionCode": 5,
+    "apk": "apk/teji-lab-v0.1.4.apk.b64",
+    "sha256": "45aab85005ba45984aa7e20c65ba4b91afa05189a4ea160a5c3c0a58181cb04e",
+    "size": 1244216
   },
   "apps": {
     "es.elteji.tejidraw": {
