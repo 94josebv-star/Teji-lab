@@ -1,0 +1,13 @@
+{
+  "app": "shame",
+  "versionName": "0.6.9",
+  "versionCode": 16,
+  "parts": [
+    "shame-v0.6.9.apk.b64.00",
+    "shame-v0.6.9.apk.b64.01",
+    "shame-v0.6.9.apk.b64.02",
+    "shame-v0.6.9.apk.b64.03"
+  ],
+  "sha256": "11f6a0d5453ed890177c506a47b59f0a36ac8092e44b867c89c8461149bc4044",
+  "size": 6983183
+}
