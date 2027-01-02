@@ -1,38 +1,38 @@
 {
   "tejilab": {
-    "versionName": "0.1.4",
-    "versionCode": 5,
-    "apk": "apk/teji-lab-v0.1.4.apk.b64",
-    "sha256": "45aab85005ba45984aa7e20c65ba4b91afa05189a4ea160a5c3c0a58181cb04e",
-    "size": 1244216
+    "versionName": "0.1.5",
+    "versionCode": 6,
+    "apk": "apk/teji-lab-v0.1.5.apk.b64",
+    "sha256": "1d665b38f51b1b3cd524be7410f3a28b6a0092bd242ad0cd6912ea4e44e601a6",
+    "size": 1248312
   },
   "apps": {
     "es.elteji.tejidraw": {
-      "versionName": "1.4.2",
-      "versionCode": 25,
-      "apk": "apk/teji-draw-v1.4.2.apk.b64",
-      "sha256": "9be38310ecd25e6ff2592657212800106ceb10666222d4d9704822a81c8f687c",
-      "size": 256365
+      "versionName": "1.4.3",
+      "versionCode": 26,
+      "apk": "apk/teji-draw-v1.4.3.apk.b64",
+      "sha256": "504a80581ef90e9d44f7e03af1ff6fbed1079a81c5abc87b79a99efda7b9ec4a",
+      "size": 260461
     },
     "es.elteji.tejifonts": {
-      "versionName": "0.9.0",
-      "versionCode": 18,
-      "apk": "apk/teji-fonts-v0.9.0.apk.b64",
-      "sha256": "4cb8cdbe2757e71cd515d0c63917095870ca8a0b024c58f5f51ddb2c3cbf7c34",
+      "versionName": "0.9.1",
+      "versionCode": 19,
+      "apk": "apk/teji-fonts-v0.9.1.apk.b64",
+      "sha256": "2d8660ada69fcac9ece64ce5f538eb089ca41c20924fb74113158ee28defc403",
       "size": 158061
     },
     "es.elteji.tejiedit": {
-      "versionName": "0.3.1",
-      "versionCode": 8,
-      "apk": "apk/teji-edit-v0.3.1.apk.b64",
-      "sha256": "2bb11757d65d3b3a37c907cd78d6001edfd2355334b96dee61f926a884d22989",
-      "size": 261266
+      "versionName": "0.3.2",
+      "versionCode": 9,
+      "apk": "apk/teji-edit-v0.3.2.apk.b64",
+      "sha256": "70e4663fc7839d1f15c9711be269929a5395d4d0efc6528ac358857c9355a459",
+      "size": 265362
     },
     "es.elteji.tejivideo": {
-      "versionName": "0.5.1",
-      "versionCode": 17,
-      "apk": "apk/teji-video-v0.5.1.apk.b64",
-      "sha256": "0ef86f32b2235544e5ef0df5c1f55eda6658048898994f5f5427daddeb5ad579",
+      "versionName": "0.5.2",
+      "versionCode": 18,
+      "apk": "apk/teji-video-v0.5.2.apk.b64",
+      "sha256": "b2618a0ecc1bdcfe4d6a1235575a73f8eb2a6e0118508d3fd6e143424495ccf4",
       "size": 415924
     }
   }
